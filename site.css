@@ -256,26 +256,6 @@ a:hover { text-decoration-thickness: 2px; }
 @media (min-width: 940px) { .hero .wrap { grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); } }
 .hero-art { position: relative; justify-self: center; width: min(100%, 420px); }
 .hero-art .device.duo { width: 100%; }
-/* The satin ribbon, hanging from the top of the page as in the diary. */
-.ribbon {
-  position: absolute;
-  top: 0;
-  width: 22px;
-  height: 62%;
-  background: linear-gradient(90deg, #6E1A1D 0%, #9E2B2B 22%, #C24A4B 46%, #A2302F 64%, #7A1C1F 100%);
-  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 16px), 0 100%);
-  filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.35));
-  z-index: 1;
-}
-.ribbon::after {
-  content: ""; position: absolute; inset: 0;
-  background: repeating-linear-gradient(180deg, rgba(255, 255, 255, 0.05) 0 1px, transparent 1px 3px);
-}
-/* Hangs from the hero's top edge, passes behind the phone and shows its tail below it. */
-.hero .ribbon { display: none; }
-@media (min-width: 940px) {
-  .hero .ribbon { display: block; left: 24%; top: -600px; height: calc(100% + 600px + 84px); }
-}
 .hero-art .device { z-index: 2; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-bottom: 26px; }
 
@@ -361,7 +341,6 @@ a:hover { text-decoration-thickness: 2px; }
 .closing .display { margin-left: auto; margin-right: auto; }
 .closing .lede { margin-left: auto; margin-right: auto; }
 .closing .hero-actions { justify-content: center; }
-.closing .ribbon { left: calc(50% + min(36vw, 420px)); height: 70%; }
 
 /* ---------- Documents (privacy, terms, support) ---------- */
 
