@@ -235,6 +235,9 @@ a:hover { text-decoration-thickness: 2px; }
 /* Real iPhone frame is part of the image. */
 .device.bare { padding: 0; background: none; border-radius: 0; box-shadow: none; filter: drop-shadow(0 26px 34px rgba(10, 5, 2, 0.55)); }
 .device.bare img { border-radius: 0; background: none; display: block; }
+.device.duo.bare { padding: 0; border-radius: 0; }
+.device.duo.bare::before { display: none; }
+.device.duo.bare img { border-radius: 0; }
 .device figcaption {
   position: absolute; left: 0; right: 0; top: calc(100% + 18px);
   text-align: center;
@@ -298,6 +301,7 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .split .art { justify-self: center; width: min(100%, 330px); }
 .split .art.wide { width: min(100%, 400px); }
+.split .art.wide.spread { width: min(100%, 600px); }
 
 .points { list-style: none; padding: 0; margin: 36px 0 0; border-top: 1px solid var(--paper-edge); }
 .points li { display: grid; grid-template-columns: 9.5em 1fr; gap: 20px; padding: 18px 0; border-bottom: 1px solid var(--paper-edge); }
