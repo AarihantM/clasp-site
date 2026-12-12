@@ -301,7 +301,8 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .split .art { justify-self: center; width: min(100%, 330px); }
 .split .art.wide { width: min(100%, 400px); }
-.split .art.wide.spread { width: min(100%, 600px); }
+.split .art.wide.spread { width: min(100%, 600px); position: relative; margin-bottom: 70px; }
+.art.spread .iphone-float { position: absolute; right: -3%; bottom: -78px; width: 25%; z-index: 2; }
 
 .points { list-style: none; padding: 0; margin: 36px 0 0; border-top: 1px solid var(--paper-edge); }
 .points li { display: grid; grid-template-columns: 9.5em 1fr; gap: 20px; padding: 18px 0; border-bottom: 1px solid var(--paper-edge); }
