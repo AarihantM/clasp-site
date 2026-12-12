@@ -232,6 +232,9 @@ a:hover { text-decoration-thickness: 2px; }
   content: ""; position: absolute; left: 3px; top: 10%; bottom: 10%; width: 4px; border-radius: 2px;
   background: linear-gradient(90deg, #4A4542, #2A2624);
 }
+/* Real iPhone frame is part of the image. */
+.device.bare { padding: 0; background: none; border-radius: 0; box-shadow: none; filter: drop-shadow(0 26px 34px rgba(10, 5, 2, 0.55)); }
+.device.bare img { border-radius: 0; background: none; display: block; }
 .device figcaption {
   position: absolute; left: 0; right: 0; top: calc(100% + 18px);
   text-align: center;
@@ -322,7 +325,7 @@ a:hover { text-decoration-thickness: 2px; }
 @media (max-width: 560px) { .note { --ry: 31px; font-size: 26px; } }
 
 /* The leather: new and well used, side by side. */
-.covers { display: flex; justify-content: center; gap: clamp(20px, 4vw, 48px); padding-bottom: 44px; }
+.covers { display: flex; align-items: flex-start; justify-content: center; gap: clamp(20px, 4vw, 48px); padding-bottom: 44px; }
 .covers .device { width: min(46%, 270px); }
 .covers .device:last-child { margin-top: 56px; }
 
